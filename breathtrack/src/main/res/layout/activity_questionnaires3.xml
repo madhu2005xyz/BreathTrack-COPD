@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Top bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#D9EFFF"
+        android:padding="12dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageButton
+            android:id="@+id/btnBack3"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:background="@null"
+            android:src="@android:drawable/ic_media_previous"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="How is your COPD?"
+            android:textStyle="bold"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Question 3 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"
+                android:elevation="4dp"
+                android:background="@drawable/question_card_bg">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="3. My Chest does not feel tight at all"
+                    android:textStyle="bold"
+                    android:textSize="22sp"
+                    android:gravity="center" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:layout_marginTop="4dp"
+                    android:text="என் மார்பு ஒருபோதும் இறுக்கமாக உணரவில்லை"
+                    android:textSize="20sp"
+                    android:gravity="center" />
+
+                <RadioGroup
+                    android:id="@+id/q3Group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginTop="8dp">
+
+                    <RadioButton
+                        android:id="@+id/q3_0"
+                        android:text="0"
+                        android:button="@null"
+                        android:background="@drawable/radio_q0"
+                        android:padding="12dp"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q3_1"
+                        android:text="1"
+                        android:button="@null"
+                        android:background="@drawable/radio_q1"
+                        android:padding="12dp"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q3_2"
+                        android:text="2"
+                        android:button="@null"
+                        android:background="@drawable/radio_q2"
+                        android:padding="12dp"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q3_3"
+                        android:text="3"
+                        android:button="@null"
+                        android:background="@drawable/radio_q3"
+                        android:padding="12dp"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q3_4"
+                        android:text="4"
+                        android:button="@null"
+                        android:background="@drawable/radio_q4"
+                        android:padding="12dp"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q3_5"
+                        android:text="5"
+                        android:button="@null"
+                        android:background="@drawable/radio_q5"
+                        android:padding="12dp"
+                        android:textSize="18sp" />
+                </RadioGroup>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="My Chest feels very tight\nஎன் மார்பு மிகவும் இறுக்கமாக உணரப்படுகிறது"
+                    android:textStyle="bold"
+                    android:textSize="22sp"
+                    android:gravity="center" />
+            </LinearLayout>
+
+            <!-- Question 4 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:elevation="4dp"
+                android:background="@drawable/question_card_bg">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="4. I have lots of energy"
+                    android:textStyle="bold"
+                    android:textSize="22sp"
+                    android:gravity="center" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="எனக்கு மிகவும் அதிக சக்தி உள்ளது"
+                    android:textStyle="bold"
+                    android:textSize="20sp"
+                    android:gravity="center" />
+
+                <RadioGroup
+                    android:id="@+id/q4Group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginTop="8dp">
+
+                    <RadioButton
+                        android:id="@+id/q4_0"
+                        android:text="0"
+                        android:button="@null"
+                        android:background="@drawable/radio_q0"
+                        android:padding="12dp"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q4_1"
+                        android:text="1"
+                        android:button="@null"
+                        android:background="@drawable/radio_q1"
+                        android:padding="12dp"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q4_2"
+                        android:text="2"
+                        android:button="@null"
+                        android:background="@drawable/radio_q2"
+                        android:padding="12dp"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q4_3"
+                        android:text="3"
+                        android:button="@null"
+                        android:background="@drawable/radio_q3"
+                        android:padding="12dp"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q4_4"
+                        android:text="4"
+                        android:button="@null"
+                        android:background="@drawable/radio_q4"
+                        android:padding="12dp"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q4_5"
+                        android:text="5"
+                        android:button="@null"
+                        android:background="@drawable/radio_q5"
+                        android:padding="12dp"
+                        android:textSize="18sp" />
+                </RadioGroup>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="I have no energy at all\nஎனக்கு ஒருபோதும் சக்தி இல்லை"
+                    android:textStyle="bold"
+                    android:textSize="22sp"
+                    android:gravity="center" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnSubmit3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/purple_500"
+        android:textColor="@android:color/white"
+        android:text="Submit Answers"
+        android:layout_margin="8dp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/btnNext3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/purple_500"
+        android:textColor="@android:color/white"
+        android:text="Next"
+        android:layout_margin="8dp"
+        android:visibility="gone" />
+</LinearLayout>

@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F8FAFC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- 🔹 Top Bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/btnBack"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/ic_arrow_back"
+                android:contentDescription="Back Button"
+                android:layout_marginEnd="10dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="My Medication Diary"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#1E293B" />
+        </LinearLayout>
+
+        <!-- 🔹 Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="10dp"
+            android:background="#E2E8F0" />
+
+        <!-- 🔸 PFT Report Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PFT Report"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#0F172A"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Condition:"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#334155"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/tvPFTCondition"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Loading..."
+            android:textSize="15sp"
+            android:textColor="#475569" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Remarks:"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#334155"
+            android:layout_marginTop="6dp" />
+
+        <TextView
+            android:id="@+id/tvPFTRemarks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Loading..."
+            android:textSize="15sp"
+            android:textColor="#475569" />
+
+        <ImageView
+            android:id="@+id/imgPFTReport"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_marginTop="8dp"
+            android:layout_gravity="center"
+            android:scaleType="fitCenter"
+            android:visibility="gone"
+            android:background="#E2E8F0"
+            android:contentDescription="PFT Report Image" />
+
+
+        <!-- 🔹 Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="14dp"
+            android:background="#CBD5E1" />
+
+        <!-- 🔸 ABG Report Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ABG Report"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#0F172A" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Condition:"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#334155"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/tvABGCondition"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Loading..."
+            android:textSize="15sp"
+            android:textColor="#475569" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Remarks:"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#334155"
+            android:layout_marginTop="6dp" />
+
+        <TextView
+            android:id="@+id/tvABGRemarks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Loading..."
+            android:textSize="15sp"
+            android:textColor="#475569" />
+
+        <ImageView
+            android:id="@+id/imgABGReport"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_marginTop="8dp"
+            android:layout_gravity="center"
+            android:scaleType="fitCenter"
+            android:visibility="gone"
+            android:background="#E2E8F0"
+            android:contentDescription="ABG Report Image" />
+
+        <!-- 🔹 Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="14dp"
+            android:background="#CBD5E1" />
+
+        <!-- 🔸 Medication Diary Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Medication Diary"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#0F172A" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Medicines:"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#334155"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/tvMedications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Loading..."
+            android:textSize="15sp"
+            android:textColor="#475569" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Remarks:"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#334155"
+            android:layout_marginTop="6dp" />
+
+        <TextView
+            android:id="@+id/tvMedRemarks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Loading..."
+            android:textSize="15sp"
+            android:textColor="#475569" />
+
+        <!-- 🔹 Bottom Padding -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="40dp" />
+
+    </LinearLayout>
+</ScrollView>

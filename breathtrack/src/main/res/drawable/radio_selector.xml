@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Checked state -->
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#ADD8E6"/> <!-- Light Blue fill when selected -->
+            <stroke android:width="2dp" android:color="#757575"/> <!-- Outline remains -->
+            <corners android:radius="8dp"/>
+        </shape>
+    </item>
+
+    <!-- Default (unchecked) state -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent"/> <!-- No fill -->
+            <stroke android:width="2dp" android:color="#757575"/> <!-- Outline -->
+            <corners android:radius="8dp"/>
+        </shape>
+    </item>
+
+</selector>

@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Top bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#D9EFFF"
+        android:padding="12dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageButton
+            android:id="@+id/btnBack4"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:background="@null"
+            android:src="@android:drawable/ic_media_previous"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="How is your COPD?"
+            android:textStyle="bold"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Question 5 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"
+                android:elevation="4dp"
+                android:background="@drawable/question_card_bg">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="5. I sleep soundly"
+                    android:textStyle="bold"
+                    android:textSize="20sp"
+                    android:gravity="center" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:layout_marginTop="4dp"
+                    android:text="நான் நிம்மதியாக தூங்குகிறேன்"
+                    android:textSize="18sp"
+                    android:gravity="center" />
+
+                <RadioGroup
+                    android:id="@+id/q5Group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginTop="8dp">
+
+                    <RadioButton android:id="@+id/q5_0" android:text="0" android:button="@null" android:background="@drawable/radio_q0" android:padding="12dp" android:textSize="18sp"/>
+                    <RadioButton android:id="@+id/q5_1" android:text="1" android:button="@null" android:background="@drawable/radio_q1" android:padding="12dp" android:textSize="18sp"/>
+                    <RadioButton android:id="@+id/q5_2" android:text="2" android:button="@null" android:background="@drawable/radio_q2" android:padding="12dp" android:textSize="18sp"/>
+                    <RadioButton android:id="@+id/q5_3" android:text="3" android:button="@null" android:background="@drawable/radio_q3" android:padding="12dp" android:textSize="18sp"/>
+                    <RadioButton android:id="@+id/q5_4" android:text="4" android:button="@null" android:background="@drawable/radio_q4" android:padding="12dp" android:textSize="18sp"/>
+                    <RadioButton android:id="@+id/q5_5" android:text="5" android:button="@null" android:background="@drawable/radio_q5" android:padding="12dp" android:textSize="18sp"/>
+                </RadioGroup>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="I do not sleep well at all\nநான் ஒருபோதும் நிம்மதியாக தூங்கவில்லை"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:gravity="center" />
+            </LinearLayout>
+
+            <!-- Question 6 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:elevation="4dp"
+                android:background="@drawable/question_card_bg">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="6. I am confident leaving my home despite my lung condition"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:gravity="center" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="என் நுரையீரல் நிலைமை இருந்தாலும், நான் வீட்டை விட்டு வெளியே செல்ல நம்பிக்கையுடன் இருக்கிறேன்"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:gravity="center" />
+
+                <RadioGroup
+                    android:id="@+id/q6Group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginTop="8dp">
+
+                    <RadioButton android:id="@+id/q6_0" android:text="0" android:button="@null" android:background="@drawable/radio_q0" android:padding="12dp" android:textSize="18sp"/>
+                    <RadioButton android:id="@+id/q6_1" android:text="1" android:button="@null" android:background="@drawable/radio_q1" android:padding="12dp" android:textSize="18sp"/>
+                    <RadioButton android:id="@+id/q6_2" android:text="2" android:button="@null" android:background="@drawable/radio_q2" android:padding="12dp" android:textSize="18sp"/>
+                    <RadioButton android:id="@+id/q6_3" android:text="3" android:button="@null" android:background="@drawable/radio_q3" android:padding="12dp" android:textSize="18sp"/>
+                    <RadioButton android:id="@+id/q6_4" android:text="4" android:button="@null" android:background="@drawable/radio_q4" android:padding="12dp" android:textSize="18sp"/>
+                    <RadioButton android:id="@+id/q6_5" android:text="5" android:button="@null" android:background="@drawable/radio_q5" android:padding="12dp" android:textSize="18sp"/>
+                </RadioGroup>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="I am not at all confident leaving my home because of my lung condition\nஎன் நுரையீரல் நிலைமையால் வீட்டை விட்டு வெளியே செல்ல நான் ஒருபோதும் நம்பிக்கையுடன் இல்லை"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:gravity="center" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnSubmit4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/purple_500"
+        android:textColor="@android:color/white"
+        android:text="Submit Answers"
+        android:layout_margin="8dp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/btnNext4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/purple_500"
+        android:textColor="@android:color/white"
+        android:text="Next"
+        android:layout_margin="8dp"
+        android:visibility="gone" />
+</LinearLayout>

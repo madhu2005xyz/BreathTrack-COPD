@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Lightbulb outline (symbol for advice/idea) -->
+    <path
+        android:fillColor="#757575"
+        android:pathData="M9,21h6v-1H9v1zm3-19c-3.87,0 -7,3.13 -7,7 0,2.53 1.5,4.7 3.63,5.67L9,18h6l0.37,-3.33C16.5,13.7 18,11.53 18,9c0,-3.87 -3.13,-7 -7,-7zM12,4c2.76,0 5,2.24 5,5 0,2.02 -1.2,3.78 -3,4.58V15h-4v-1.42C8.2,12.78 7,11.02 7,9c0,-2.76 2.24,-5 5,-5z"/>
+</vector>

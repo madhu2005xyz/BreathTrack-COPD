@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_100">#E1BEE7</color>
+    <color name="purple_400">#AB47BC</color>
+    <color name="purple_500">#9C27B0</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="light_green">#90EE90</color>
+    <color name="light_red">#FF7F7F</color>
+    <color name="lightLavender">#EDE7F6</color>
+    <color name="acceptedColor">#D0F0C0</color> <!-- Light green -->
+    <color name="rejectedColor">#F4C2C2</color> <!-- Light red -->
+    <color name="pendingColor">#FFFFE0</color>
+    <color name="green">#00C853</color> <!-- nice material green -->
+    <!-- Light yellow -->
+
+
+</resources>

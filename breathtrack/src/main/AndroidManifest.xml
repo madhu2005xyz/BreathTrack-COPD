@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.simats.breathtrack">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <!-- WRITE_EXTERNAL_STORAGE is sometimes needed on older Android versions -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- For Android 13+ optional read media permission (request at runtime if used) -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:icon="@drawable/copd"
+        android:roundIcon="@drawable/copd"
+        android:label="BreathTrack"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BreathTrack"
+        android:usesCleartextTraffic="true"
+        android:networkSecurityConfig="@xml/network_security_config">
+
+        <!-- FileProvider to share file:// URIs with camera and other apps -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <!-- Launcher -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Login / Signup -->
+        <activity android:name=".PatientSignupActivity" android:exported="false" />
+        <activity android:name=".LoginActivity" android:exported="true" />
+        <activity android:name=".PatientLoginActivity" android:exported="true" />
+        <activity android:name=".DoctorLoginActivity" android:exported="true" />
+        <activity android:name=".DoctorSignUpActivity" android:exported="false" />
+
+        <!-- Dashboards -->
+        <activity android:name=".DoctorDashboardActivity" android:exported="false" />
+        <activity android:name=".PatientDashboardActivity" android:exported="false" />
+
+        <!-- Lists and Others -->
+        <activity android:name=".PatientListActivity" android:exported="false" />
+        <activity android:name=".SubmitPatientReportActivity" android:exported="false" />
+        <activity android:name=".AppointmentsActivity" android:exported="false" />
+        <activity android:name=".PatientDetailActivity" android:exported="true" />
+        <activity android:name=".ProfileActivity" android:exported="true" />
+
+        <!-- Notification Activity -->
+        <activity android:name=".NotificationActivity" android:exported="false" />
+
+        <!-- Patient Form Activity -->
+        <activity
+            android:name=".PatientFormActivity"
+            android:exported="true"
+            android:label="Patient Form" />
+
+        <!-- Questionnaires -->
+        <activity android:name=".QuestionnairesActivity" android:exported="true" />
+        <activity android:name=".Questionnaires2Activity" android:exported="true" />
+        <activity android:name=".Questionnaires3Activity" android:exported="true" />
+        <activity android:name=".Questionnaires4Activity" android:exported="true" />
+        <activity android:name=".Questionnaires5Activity" android:exported="true" />
+
+        <!-- Other Features -->
+        <activity android:name=".OxygenActivity" android:exported="false" />
+        <activity android:name=".LungFunctionActivity" android:exported="false" />
+        <activity android:name=".CheckuptemperatureActivity" android:exported="false" />
+        <activity android:name=".AdviceActivity" android:exported="false" />
+        <activity android:name=".AppointmentFormActivity" android:exported="false" />
+        <activity android:name=".PFTValuesActivity" android:exported="false" />
+        <activity android:name=".ABGReportActivity" android:exported="false" />
+        <activity android:name=".PatientProfileActivity" android:exported="true" />
+        <activity android:name=".MyCOPDActivity" android:exported="false" />
+
+        <!-- Medication Diary and Videos -->
+        <activity android:name=".MedicationDiaryActivity" android:exported="false" />
+        <activity android:name=".VideosActivity" android:exported="false" />
+        <activity android:name=".MyMedicationDiaryActivity" android:exported="false" />
+        <activity android:name=".MyVideosActivity" android:exported="false" />
+        <activity android:name=".UploadVideoActivity" android:exported="false" />
+
+    </application>
+</manifest>

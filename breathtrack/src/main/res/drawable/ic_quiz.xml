@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="@android:color/black">
+
+    <!-- Question mark inside a circle -->
+    <path
+        android:fillColor="@android:color/black"
+        android:pathData="M12,2a10,10 0 1,0 10,10A10,10 0 0,0 12,2zm1,17h-2v-2h2zm1.1,-7.75l-0.9,0.92V14h-2v-2.5a1,1 0 0,1 .29,-0.71l1.2,-1.2a1.5,1.5 0 1,0 -2.6,-1 1,1 0 0,1 -2,0 3.5,3.5 0 1,1 6,2.5z"/>
+</vector>

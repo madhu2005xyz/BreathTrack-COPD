@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- checked: colored background + check icon -->
+    <item android:state_checked="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="#B1E1FE"/>
+                    <stroke android:width="2dp" android:color="#757575"/>
+                    <corners android:radius="8dp"/>
+                </shape>
+            </item>
+            <item
+                android:drawable="@drawable/ic_check_black"
+                android:width="20dp"
+                android:height="20dp"
+                android:gravity="center" />
+        </layer-list>
+    </item>
+
+    <!-- unchecked: just colored background (keeps same color) -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#B1E1FE"/>
+            <stroke android:width="2dp" android:color="#757575"/>
+            <corners android:radius="8dp"/>
+        </shape>
+    </item>
+</selector>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:gravity="center_horizontal"
+    android:padding="20dp">
+
+    <!-- 🔙 Top Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/rounded_button"
+        android:padding="12dp"
+        android:layout_marginBottom="40dp"
+        android:layout_marginTop="10dp"
+        android:elevation="2dp">
+
+        <ImageView
+            android:id="@+id/backButton"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_arrow_back"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Submit Patient Report"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginStart="8dp"
+            android:textColor="#000000" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Submit Patient Report"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:layout_marginTop="8dp" />
+
+
+    <!-- 👤 Profile Icon -->
+    <ImageView
+        android:id="@+id/profileIcon"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/ic_person"
+        android:contentDescription="Profile Icon"
+        android:layout_marginBottom="40dp" />
+
+    <Button
+        android:id="@+id/btnPFTValues"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="PFT Values"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/rounded_pft_button"
+        android:layout_marginBottom="20dp"
+        android:drawablePadding="10dp"
+        android:layoutDirection="ltr"
+        android:drawableStart="@drawable/ic_pft_values" />
+
+    <Button
+        android:id="@+id/btnABGReport"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="ABG Report"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/rounded_abg_button"
+        android:layout_marginBottom="20dp"
+        android:drawablePadding="10dp"
+        android:layoutDirection="ltr"
+        android:drawableStart="@drawable/ic_abg_report" />
+
+    <Button
+        android:id="@+id/btnMedicationDiary"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Medication Diary"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/rounded_medication_button"
+        android:drawablePadding="10dp"
+        android:layoutDirection="ltr"
+        android:drawableStart="@drawable/ic_medication" />
+
+
+
+</LinearLayout>

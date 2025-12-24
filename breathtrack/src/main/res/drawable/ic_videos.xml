@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Video rectangle -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M4,6h12c1.1,0 2,0.9 2,2v8c0,1.1 -0.9,2 -2,2H4c-1.1,0 -2,-0.9 -2,-2V8c0,-1.1 0.9,-2 2,-2z"/>
+
+    <!-- Play button inside -->
+    <path
+        android:fillColor="#757575"
+        android:pathData="M10,9.5v5l4.5,-2.5L10,9.5z"/>
+
+    <!-- Side camera lens (video cam style) -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M20,8l3,2v4l-3,2V8z"/>
+</vector>

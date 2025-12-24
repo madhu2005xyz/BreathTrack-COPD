@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App name -->
+    <string name="app_name">BreathTrack</string>
+
+    <!-- Icon content descriptions -->
+    <string name="questionnaires_icon_desc">Questionnaires icon</string>
+    <string name="checkup_icon_desc">Checkup icon</string>
+    <string name="advice_icon_desc">Advice icon</string>
+    <string name="videos_icon_desc">Videos icon</string>
+    <string name="videos">Videos</string>
+    <string name="profile">Profile</string>
+    <string name="back">Back</string>
+    <string name="select_gender_prompt">Select Gender</string>
+    <string name="logout">Logout</string>
+    <string name="back_icon_desc">Back</string>
+    <string name="menu_icon_desc">Menu</string>
+    <string name="notifications_icon_desc">Notifications icon</string>
+
+    <!-- Navigation Drawer -->
+    <string name="nav_profile">Profile</string>
+    <string name="nav_logout">Logout</string>
+
+    <!-- Doctor Dashboard -->
+    <string name="doctor_dashboard">Doctor Dashboard</string>
+    <string name="doctor_image_desc">Doctor image</string>
+    <string name="appointments">Appointments</string>
+    <string name="appointments_icon_desc">Appointments icon</string>
+    <string name="patient_list">Patient List</string>
+    <string name="patient_list_icon_desc">Patient list icon</string>
+    <string name="patient_reports">Patient Reports</string>
+    <string name="patient_reports_icon_desc">Patient reports icon</string>
+    <string name="increase_lung">Increase Lung</string>
+    <string name="decrease_lung">Decrease Lung</string>
+
+
+</resources>

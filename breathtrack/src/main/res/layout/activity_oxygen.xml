@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:padding="16dp">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/oxygenHeading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Oxygen Saturation"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="#333333"/>
+
+    <!-- Oxygen Image (cover 3/4 screen height) -->
+    <ImageView
+        android:id="@+id/oxygenImage"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="3"
+        android:layout_marginBottom="24dp"
+        android:scaleType="fitCenter"
+        android:contentDescription="Oxygen Image"
+        android:src="@drawable/oxysaturation" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="95dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/rounded_counter_light_blue"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <!-- Minus Button -->
+        <ImageButton
+            android:id="@+id/btnDecreaseOxygen"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:backgroundTint="@color/white"
+            android:clickable="true"
+            android:contentDescription="Decrease"
+            android:focusable="true"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_remove"
+            android:tint="@android:color/black" />
+
+        <!-- Oxygen Counter -->
+        <TextView
+            android:id="@+id/oxygenCounterText"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/rounded_counter_light_blue"
+            android:gravity="center"
+            android:text="100"
+            android:textColor="#000000"
+            android:textSize="24sp" />
+
+        <!-- Plus Button -->
+        <ImageButton
+            android:id="@+id/btnIncreaseOxygen"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:backgroundTint="@color/white"
+            android:clickable="true"
+            android:contentDescription="Increase"
+            android:focusable="true"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_add"
+            android:tint="@android:color/black" />
+    </LinearLayout>
+
+    <!-- Next Button -->
+    <Button
+        android:id="@+id/btnNextOxygen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Next"
+        android:backgroundTint="#4FC3F7"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:layout_marginTop="20dp"/>
+</LinearLayout>

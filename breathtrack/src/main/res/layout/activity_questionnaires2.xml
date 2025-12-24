@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Top bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#D9EFFF"
+        android:padding="12dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageButton
+            android:id="@+id/btnBack2"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:background="@null"
+            android:src="@android:drawable/ic_media_previous"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="How is your COPD?"
+            android:textStyle="bold"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Question 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"
+                android:elevation="4dp"
+                android:background="@drawable/question_card_bg">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="1. I never Cough"
+                    android:textStyle="bold"
+                    android:textSize="20sp"
+                    android:gravity="center" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:layout_marginTop="4dp"
+                    android:text="எனக்கு ஒருபோதும் இருமல் வராது"
+                    android:textSize="18sp"
+                    android:gravity="center" />
+
+                <!-- Rating buttons -->
+                <RadioGroup
+                    android:id="@+id/q1Group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginTop="8dp">
+
+                    <RadioButton
+                        android:id="@+id/q1_0"
+                        android:text="0"
+                        android:background="@drawable/radio_q0"
+                        android:button="@null"
+                        android:padding="12dp"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q1_1"
+                        android:text="1"
+                        android:background="@drawable/radio_q1"
+                        android:button="@null"
+                        android:padding="12dp"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q1_2"
+                        android:text="2"
+                        android:background="@drawable/radio_q2"
+                        android:button="@null"
+                        android:padding="12dp"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q1_3"
+                        android:text="3"
+                        android:background="@drawable/radio_q3"
+                        android:button="@null"
+                        android:padding="12dp"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q1_4"
+                        android:text="4"
+                        android:background="@drawable/radio_q4"
+                        android:button="@null"
+                        android:padding="12dp"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q1_5"
+                        android:text="5"
+                        android:background="@drawable/radio_q5"
+                        android:button="@null"
+                        android:padding="12dp"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp" />
+                </RadioGroup>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textStyle="bold"
+                    android:text="I Cough all times\nஎனக்கு எப்போதும் இருமல் வருகிறது"
+                    android:textSize="19sp"
+                    android:gravity="center" />
+            </LinearLayout>
+
+            <!-- Question 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:elevation="4dp"
+                android:background="@drawable/question_card_bg">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="2. I have no phlegm (mucus) in my chest at all"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:gravity="center" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:layout_marginTop="4dp"
+                    android:text="எனக்கு மார்பில் சளி எதுவும் இல்லை"
+                    android:textSize="18sp"
+                    android:gravity="center" />
+
+                <!-- Rating buttons -->
+                <RadioGroup
+                    android:id="@+id/q2Group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginTop="8dp">
+
+                    <RadioButton
+                        android:id="@+id/q2_0"
+                        android:text="0"
+                        android:background="@drawable/radio_q0"
+                        android:button="@null"
+                        android:padding="12dp"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q2_1"
+                        android:text="1"
+                        android:background="@drawable/radio_q1"
+                        android:button="@null"
+                        android:padding="12dp"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q2_2"
+                        android:text="2"
+                        android:background="@drawable/radio_q2"
+                        android:button="@null"
+                        android:padding="12dp"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q2_3"
+                        android:text="3"
+                        android:background="@drawable/radio_q3"
+                        android:button="@null"
+                        android:padding="12dp"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q2_4"
+                        android:text="4"
+                        android:background="@drawable/radio_q4"
+                        android:button="@null"
+                        android:padding="12dp"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp" />
+
+                    <RadioButton
+                        android:id="@+id/q2_5"
+                        android:text="5"
+                        android:background="@drawable/radio_q5"
+                        android:button="@null"
+                        android:padding="12dp"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp" />
+                </RadioGroup>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textStyle="bold"
+                    android:text="My Chest is completely full of phlegm (mucus)\nஎன் மார்பு முழுவதும் சளியால் நிரம்பியுள்ளது"
+                    android:textSize="18sp"
+                    android:gravity="center" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Submit Button - Initially hidden -->
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/purple_500"
+        android:textColor="@android:color/white"
+        android:text="Submit Answers"
+        android:layout_margin="8dp"
+        android:visibility="gone" />
+
+    <!-- Next Button - Shown after submit -->
+    <Button
+        android:id="@+id/btnNext2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/purple_500"
+        android:textColor="@android:color/white"
+        android:text="Next"
+        android:layout_margin="8dp"
+        android:visibility="gone" />
+</LinearLayout>
